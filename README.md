@@ -54,8 +54,8 @@ docker compose exec app php artisan db:seed --force
 
 Une fois lancé, le projet est accessible aux adresses suivantes :
 
-- **Application Web** : [http://151.80.144.159:8085](http://151.80.144.159:8085)
-- **PhpMyAdmin (BDD)** : [http://151.80.144.159:8086](http://151.80.144.159:8086)
+- **Application Web** : Port 8085
+- **PhpMyAdmin (BDD)** : Port 8086
 
 *(Remplacez l'IP par `localhost` si vous testez en local).*
 
